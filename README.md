@@ -1,0 +1,1 @@
+End-to-end PySpark project analyzing an e-commerce dataset. Covers data cleaning, transformations, aggregations, window functions, joins, and SQL queries. Extracts insights on revenue trends, customer behavior, and product performance.
