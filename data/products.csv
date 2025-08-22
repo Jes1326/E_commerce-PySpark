@@ -1,0 +1,41 @@
+product_id,product_name,category,sub_category,brand
+P001,Apple Laptop,Electronics,Laptop,LG
+P002,Sony Laptop,Electronics,Laptop,Adidas
+P003,Whirlpool Mobile,Electronics,Mobile,Philips
+P004,Samsung Mobile,Electronics,Mobile,Nike
+P005,Sony Tablet,Electronics,Tablet,LG
+P006,Whirlpool Tablet,Electronics,Tablet,Philips
+P007,Philips Headphones,Electronics,Headphones,Adidas
+P008,Apple Headphones,Electronics,Headphones,Apple
+P009,Puma Camera,Electronics,Camera,Apple
+P010,Puma Camera,Electronics,Camera,Nike
+P011,Puma T-Shirt,Fashion,T-Shirt,LG
+P012,Puma T-Shirt,Fashion,T-Shirt,LG
+P013,Nike Jeans,Fashion,Jeans,Puma
+P014,Apple Jeans,Fashion,Jeans,Dell
+P015,Puma Shoes,Fashion,Shoes,Whirlpool
+P016,Whirlpool Shoes,Fashion,Shoes,LG
+P017,LG Jacket,Fashion,Jacket,Dell
+P018,Apple Jacket,Fashion,Jacket,Adidas
+P019,Samsung Watch,Fashion,Watch,LG
+P020,Sony Watch,Fashion,Watch,Whirlpool
+P021,Whirlpool Blender,Home Appliances,Blender,Whirlpool
+P022,LG Blender,Home Appliances,Blender,Dell
+P023,Dell Washing Machine,Home Appliances,Washing Machine,Apple
+P024,Samsung Washing Machine,Home Appliances,Washing Machine,Adidas
+P025,Philips Microwave,Home Appliances,Microwave,Samsung
+P026,Sony Microwave,Home Appliances,Microwave,Apple
+P027,Apple Vacuum,Home Appliances,Vacuum,Puma
+P028,Philips Vacuum,Home Appliances,Vacuum,Dell
+P029,Samsung Refrigerator,Home Appliances,Refrigerator,Adidas
+P030,Sony Refrigerator,Home Appliances,Refrigerator,Puma
+P031,Samsung Novel,Books,Novel,LG
+P032,Whirlpool Novel,Books,Novel,Nike
+P033,LG Comics,Books,Comics,Samsung
+P034,Nike Comics,Books,Comics,Adidas
+P035,Dell Textbook,Books,Textbook,Whirlpool
+P036,Whirlpool Textbook,Books,Textbook,Nike
+P037,Sony Magazine,Books,Magazine,Whirlpool
+P038,Apple Magazine,Books,Magazine,LG
+P039,Philips Notebook,Books,Notebook,Sony
+P040,Dell Notebook,Books,Notebook,Adidas

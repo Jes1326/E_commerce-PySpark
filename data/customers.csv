@@ -1,0 +1,101 @@
+customer_id,name,age,gender,city,signup_date
+C001,James Velasquez,26,F,Tiffanyview,2023-08-02
+C002,Christopher Brooks,31,F,Beckyview,2024-04-20
+C003,Phillip Miller,34,F,Larsonside,2022-10-20
+C004,Kelly Barrera,25,M,Danielhaven,2022-12-12
+C005,Cynthia Lee,35,M,Kimberlymouth,2025-01-14
+C006,Michael Torres,38,M,Port James,2025-07-19
+C007,Emily Jackson,57,M,West Sara,2023-01-17
+C008,Seth Burke,59,M,Port Vickie,2024-02-15
+C009,Tracy Hudson,24,M,West Joshua,2024-04-22
+C010,Abigail Nicholson,27,M,Smithside,2024-08-02
+C011,Brian Church,52,F,South Jackieborough,2024-04-04
+C012,David Williams,39,M,Velazquezport,2022-10-22
+C013,Jane Simmons,36,M,West Richard,2023-07-06
+C014,Dillon Lynn,51,F,Gonzalezmouth,2023-06-25
+C015,Crystal Knight,18,F,South Jacquelineborough,2024-09-28
+C016,Kevin Taylor,34,M,West Manuel,2023-07-17
+C017,Daniel Lawrence,56,M,West Jackland,2022-11-30
+C018,Albert Mcdonald,26,F,Lake Joseph,2024-03-31
+C019,David Smith,55,M,Wareville,2025-02-05
+C020,Ashley Snow,54,F,East Ashleymouth,2023-01-18
+C021,Evelyn Drake,19,F,Port Amanda,2025-04-16
+C022,Nicole Martinez,26,M,South Hannahborough,2023-06-22
+C023,Logan Simmons,52,M,Sweeneymouth,2024-06-12
+C024,Andrew Wright,49,F,Katherinefurt,2024-03-24
+C025,Bryan Johnson,34,F,Lake Elizabeth,2023-11-20
+C026,Jennifer Simmons,24,F,Romerochester,2025-05-12
+C027,Lisa Dominguez,55,F,Karenland,2023-12-17
+C028,Benjamin Hunter,22,F,Lauraton,2024-10-09
+C029,Michelle Diaz,25,M,Dominiqueshire,2023-02-25
+C030,Peter Hanson,43,F,Lake Austinland,2025-06-22
+C031,Brian Davis,38,M,Peterhaven,2023-04-22
+C032,Dylan Stein,46,M,Bellberg,2023-04-20
+C033,Nathan Banks,19,F,Williamschester,2024-07-06
+C034,Tanya Brown,38,M,Hansonmouth,2024-09-30
+C035,David Watson,44,F,Port Rachelport,2023-11-11
+C036,Christie Barnett MD,31,F,Port Amandatown,2023-04-10
+C037,Kristen Dickson,46,F,Susanton,2025-01-06
+C038,Christopher Salazar,59,M,Shawnfurt,2023-04-23
+C039,Michael Gordon,40,M,New Nicole,2024-12-01
+C040,Kayla Rogers,36,M,West Jennifer,2025-05-01
+C041,Benjamin Hanna,28,M,Julieborough,2025-01-31
+C042,Joshua Smith,32,F,South Lauramouth,2022-11-21
+C043,Michelle Gray,43,F,East Jennifer,2024-12-12
+C044,Brandon Smith,52,M,Port Michaelbury,2025-04-08
+C045,Brandon Gregory,53,F,Port Blaketon,2023-03-23
+C046,Amy Lewis,47,M,East Kristin,2024-04-11
+C047,Lorraine Hudson,33,M,Johnfort,2023-09-09
+C048,Anthony Mitchell,27,M,Julieberg,2023-03-14
+C049,Nicholas Roy,48,M,North Joseph,2025-03-12
+C050,Gina Hoover,48,M,East Isaacfurt,2022-10-24
+C051,Kristina Peters,41,M,Bowmanchester,2024-08-01
+C052,Nicholas Anderson,56,M,Thomashaven,2024-10-05
+C053,Daisy Rodriguez,29,M,Williamsland,2025-04-18
+C054,Adam Coleman,57,F,Jacobburgh,2023-12-03
+C055,Justin Harrison,47,F,North Tylerfort,2025-06-24
+C056,Steven Evans,40,F,Powellfort,2025-08-04
+C057,Jason Miller,42,M,Lancemouth,2025-02-17
+C058,John Carter,24,F,Port Nathanielshire,2024-06-30
+C059,Tiffany Thompson,28,F,East Josephtown,2024-03-10
+C060,Douglas Roach,45,F,Howardberg,2023-09-17
+C061,Jacob Archer,39,M,Moorechester,2022-11-08
+C062,Terry Bradshaw,47,M,Michelleton,2025-03-13
+C063,Yesenia Miller,53,M,Kimhaven,2023-03-05
+C064,Betty Prince,24,F,Jenniferhaven,2023-05-07
+C065,Steven Little,44,F,Randyville,2025-05-13
+C066,Krista Kaiser,37,M,Donovanland,2025-04-06
+C067,Sandra Lewis,55,M,South Ginastad,2022-11-20
+C068,Christopher Sherman,59,M,North Lindsay,2023-08-13
+C069,Todd Long,36,M,Morenomouth,2024-04-30
+C070,Jasmin Dodson,45,M,Faithstad,2023-04-02
+C071,Robert Miller,44,F,West Laurenstad,2025-03-25
+C072,Karen Mahoney,46,M,Phillipview,2022-12-31
+C073,Grace Williams,42,F,Robertbury,2025-07-11
+C074,Mary Johnston,52,M,Isaacport,2023-05-07
+C075,Keith Potter,55,F,Westfurt,2023-03-22
+C076,John Barnes,22,M,North Pamela,2024-07-13
+C077,William Huff,39,M,South Williamstad,2024-02-14
+C078,Stephanie Carpenter,58,M,Hansenhaven,2022-08-22
+C079,Chad Preston,21,M,Kirbyfurt,2023-09-28
+C080,Wayne Day,24,F,Russellburgh,2022-08-24
+C081,William Chung,21,F,Port Danielleberg,2024-12-19
+C082,Frank Torres,45,M,West Stephentown,2024-07-11
+C083,Dennis Schmidt,54,F,South Thomasshire,2023-02-20
+C084,Amber Delgado,39,M,South Michaelhaven,2023-10-13
+C085,Michele Figueroa,51,F,Steinberg,2024-08-14
+C086,Molly Clark,60,M,East Brianstad,2022-10-20
+C087,Tanya Hunt,48,M,Rhondachester,2024-06-22
+C088,Adam Tyler,21,M,East Erikafurt,2025-02-02
+C089,Daniel Taylor,33,M,Ericstad,2023-09-01
+C090,Jeffrey Wolfe,36,M,Dawsontown,2024-04-30
+C091,Amber Graham,30,F,Robinsonmouth,2025-06-08
+C092,Harry Steele,27,F,Martinezmouth,2024-06-13
+C093,Jorge Fisher,43,M,Sarahside,2023-09-22
+C094,Timothy Reyes,58,F,New Arthurside,2023-03-06
+C095,Katelyn Wilson,25,F,New Dannymouth,2025-05-15
+C096,Linda Pierce,50,F,Johnburgh,2024-07-25
+C097,Paul Smith,25,F,East Tony,2023-10-10
+C098,Jerome Ellis,39,F,Port Joseburgh,2022-12-01
+C099,Cristian Vang,33,M,Martinezshire,2022-09-11
+C100,Justin Shea,37,F,Kimberlystad,2023-04-27
